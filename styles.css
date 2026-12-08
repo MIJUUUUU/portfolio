@@ -1059,7 +1059,7 @@ body::after {
 
 .hero-title {
   margin: 0;
-  font-size: clamp(6rem, 15.8vw, 13.6rem);
+  font-size: clamp(5.6rem, 14.6vw, 12.4rem);
   line-height: 0.77;
   letter-spacing: -0.03em;
   text-transform: uppercase;
@@ -1071,30 +1071,33 @@ body::after {
 .title-line {
   display: flex;
   align-items: flex-end;
-  gap: 0.01em;
+  gap: 0.015em;
   flex-wrap: nowrap;
   width: fit-content;
 }
 
 .title-line-offset {
-  padding-left: clamp(6rem, 6.6vw, 7rem);
-  margin-top: -0.1em;
+  padding-left: clamp(5.6rem, 6.1vw, 6.4rem);
+  margin-top: -0.02em;
 }
 
 .letter-block {
   display: inline-block;
   position: relative;
   font-family: "Archivo Black", sans-serif;
-  font-size: clamp(6rem, 15.8vw, 13.6rem);
+  font-size: clamp(5.6rem, 14.6vw, 12.4rem);
   letter-spacing: -0.055em;
   color: transparent;
   background-clip: text;
   -webkit-background-clip: text;
+  background-size: 100% 220%;
+  background-position: 0 0%;
   filter: drop-shadow(4px 6px 0 rgba(0, 0, 0, 0.16))
     drop-shadow(0 16px 24px rgba(0, 0, 0, 0.2));
   transition:
     transform 0.35s ease,
-    filter 0.35s ease;
+    filter 0.35s ease,
+    background-position 0.5s cubic-bezier(0.3, 0.7, 0.2, 1);
   opacity: 0;
   transform: translateY(30px);
   animation: wordmark-rise 0.7s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
@@ -1102,6 +1105,7 @@ body::after {
 
 .letter-block:hover {
   transform: translateY(-5px) scale(1.02);
+  background-position: 0 100%;
 }
 
 .letter-block::after {
@@ -1109,19 +1113,43 @@ body::after {
 }
 
 .fill-blue {
-  background-image: linear-gradient(180deg, #7fb3f5, #4a7fe0);
+  background-image: linear-gradient(
+    180deg,
+    #7fb3f5,
+    #4a7fe0,
+    #8fe3b8,
+    #4a7fe0
+  );
 }
 
 .fill-green {
-  background-image: linear-gradient(180deg, #8fe3b8, #4bbd88);
+  background-image: linear-gradient(
+    180deg,
+    #8fe3b8,
+    #4bbd88,
+    #ffe27a,
+    #4bbd88
+  );
 }
 
 .fill-yellow {
-  background-image: linear-gradient(180deg, #ffe27a, #e6b93a);
+  background-image: linear-gradient(
+    180deg,
+    #ffe27a,
+    #e6b93a,
+    #ff9ec7,
+    #e6b93a
+  );
 }
 
 .fill-pink {
-  background-image: linear-gradient(180deg, #ff9ec7, #e0508e);
+  background-image: linear-gradient(
+    180deg,
+    #ff9ec7,
+    #e0508e,
+    #7fb3f5,
+    #e0508e
+  );
 }
 
 .title-line .letter-block:nth-child(1) {
