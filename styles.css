@@ -1071,14 +1071,14 @@ body::after {
 .title-line {
   display: flex;
   align-items: flex-end;
-  gap: 0.015em;
+  gap: 0.01em;
   flex-wrap: nowrap;
   width: fit-content;
 }
 
 .title-line-offset {
   padding-left: clamp(5.6rem, 6.1vw, 6.4rem);
-  margin-top: -0.02em;
+  margin-top: -0.1em;
 }
 
 .letter-block {
@@ -1092,8 +1092,7 @@ body::after {
   -webkit-background-clip: text;
   background-size: 100% 220%;
   background-position: 0 0%;
-  filter: drop-shadow(4px 6px 0 rgba(0, 0, 0, 0.16))
-    drop-shadow(0 16px 24px rgba(0, 0, 0, 0.2));
+  filter: drop-shadow(0 16px 24px rgba(0, 0, 0, 0.16));
   transition:
     transform 0.35s ease,
     filter 0.35s ease,
@@ -1109,7 +1108,14 @@ body::after {
 }
 
 .letter-block::after {
-  content: none;
+  content: attr(data-shadow);
+  position: absolute;
+  left: 4px;
+  top: 6px;
+  z-index: -1;
+  background: none;
+  -webkit-text-fill-color: rgba(0, 0, 0, 0.16);
+  color: rgba(0, 0, 0, 0.16);
 }
 
 .fill-blue {
