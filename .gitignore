@@ -8,3 +8,6 @@ dist/
 
 # Unused recordings replaced by dashboard images
 /public/videos/
+
+# Personal photo, not part of the portfolio app
+/증명사진_new2.png
