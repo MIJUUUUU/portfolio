@@ -1351,7 +1351,7 @@ function PortfolioHome() {
         <div className="profile-grid">
           <section className="profile-intro">
             <p className="profile-kicker">About Me</p>
-            <h3 className="profile-title">
+            <h2 className="profile-title">
               데이터를 연결해
               <br />
               AI 서비스로
@@ -1359,7 +1359,7 @@ function PortfolioHome() {
               가치를 만드는
               <br />
               개발자, <strong>이미주</strong>입니다.
-            </h3>
+            </h2>
 
             <p className="profile-copy">
 데이터 분석부터 AI 서비스 기획·개발, 배포 자동화와 서비스 운영·유지보수까지 경험하며, 현업의 문제를 이해하고 데이터와 AI를 활용해 실질적인 업무 변화를 만드는 서비스를 기획하고 구현해왔습니다.
