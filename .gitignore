@@ -11,3 +11,8 @@ dist/
 
 # Personal photo, not part of the portfolio app
 /증명사진_new2.png
+
+# Notion export working files, not part of the portfolio app
+/notion-import-portfolio.zip
+/notion-import-portfolio/
+/output/
